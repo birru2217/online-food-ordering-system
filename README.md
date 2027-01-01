@@ -15,6 +15,7 @@ A responsive and user-friendly online food ordering web application developed to
 If you need only the database file to set up the system, you can directly download the SQL dump file by clicking the button below:
 
 [![Download SQL Database](https://img.shields.io/badge/Download-MySQL_Database_SQL-blue?style=for-the-badge&logo=mysql&logoColor=white)](https://github.com/birru2217/online-food-ordering-system/raw/main/database/food_ordering_system.sql)
+# Best Online Food Ordering System 🍔🍕
 
 ---
 
